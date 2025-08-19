@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="Submit Order Test">
+        <parameter name="email" value="cristi_manea@gmail.com"/>
+        <parameter name="password" value="Parola123"/>
+        <parameter name="productName" value="ZARA COAT 3"/>
+        <classes>
+            <class name="org.tests.SubmitOrderV2Test"/>
+        </classes>
+    </test>
+</suite>
